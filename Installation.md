@@ -1,17 +1,17 @@
 esdoc-shell
-===========
+--------
 
 ES-DOC command line shell
 
 
 General commands
-===========
+--------
 
 \tinstall-python-venv  
 \t\tinstall server/client virtual environments  
 
 api specific commands
-===========
+--------
 \tapi-test  
 \t\texecutes api automated tests  
 \tapi-run  
@@ -30,7 +30,7 @@ api specific commands
 \t\texecutes miscellaneous script  
 	
 meta-progamming (mp) specific commands
-===========
+--------
 \tmp-test  
 \t\texecutes mp automated tests  
 \tmp-build  
@@ -39,7 +39,7 @@ meta-progamming (mp) specific commands
 \t\tbuilds custom schema as proof of concept  
 	
 pyesdoc commands
-===========
+--------
 \tpyesdoc-test  
 \t\texecutes pyesdoc automated tests  
 \tpyesdoc-publishing-scenario  
