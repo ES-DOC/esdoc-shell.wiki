@@ -1,8 +1,10 @@
 general commands
 --------
-
-  * install-python-venv  
-    * install server/client virtual environments  
+  * install  
+    * installs es-doc software (client & server)  
+    * sets up required python virtual environments
+    * downloads es-doc source code form git-hub
+    * initializes es-doc databases
 
 api commands
 --------
