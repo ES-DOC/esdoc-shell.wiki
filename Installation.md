@@ -5,3 +5,4 @@ cd ~/esdoc
 git clone https://github.com/ES-DOC/esdoc-shell.git  
 cd esdoc-shell/src  
 ./esdoc.sh install  
+
