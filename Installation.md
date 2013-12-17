@@ -4,43 +4,43 @@ esdoc-shell
 ES-DOC command line shell
 
 
-General commands
+general commands
 --------
 
-\tinstall-python-venv  
-\t\tinstall server/client virtual environments  
+  * install-python-venv  
+    * install server/client virtual environments  
 
-api specific commands
+api commands
 --------
-\tapi-test  
-\t\texecutes api automated tests  
-\tapi-run  
-\t\tlaunches api web application  
-\tapi-db-init  
-\t\tinitializes database  
-\tapi-db-ingest  
-\t\tingests published documents from atom feeds  
-\tapi-db-ingest-debug  
-\t\truns ingestion debug script  
-\tapi-comparator-setup  
-\t\texecutes comparator setup  
-\tapi-visualizer-setup  
-\t\texecutes visualizer setup  
-\tapi-misc  
-\t\texecutes miscellaneous script  
+  * api-test  
+    * executes api automated tests  
+  * api-run  
+    * launches api web application  
+  * api-db-init  
+    * initializes database  
+  * api-db-ingest  
+    * ingests published documents from atom feeds  
+  * api-db-ingest-debug  
+    * runs ingestion debug script  
+  * api-comparator-setup  
+    * executes comparator setup  
+  * api-visualizer-setup  
+    * executes visualizer setup  
+  * api-misc  
+    * executes miscellaneous script  
 	
-meta-progamming (mp) specific commands
+meta-progamming (mp) commands
 --------
-\tmp-test  
-\t\texecutes mp automated tests  
-\tmp-build  
-\t\tbuilds pyesdoc from meta-programming framework  
-\tmp-custom-schema  
-\t\tbuilds custom schema as proof of concept  
+  * mp-test  
+    * executes mp automated tests  
+  * mp-build  
+    * builds pyesdoc from meta-programming framework  
+  * mp-custom-schema  
+    * builds custom schema as proof of concept  
 	
 pyesdoc commands
 --------
-\tpyesdoc-test  
-\t\texecutes pyesdoc automated tests  
-\tpyesdoc-publishing-scenario  
-\t\tillustrates pyesdoc usage scenarios  
+  * pyesdoc-test  
+    * executes pyesdoc automated tests  
+  * pyesdoc-publishing-scenario  
+    * illustrates pyesdoc usage scenarios  
