@@ -45,37 +45,45 @@ cd YOUR_WORKING_DIRECTORY
 
 ## Supported commands
 
-### run-api
-Launches esdoc-api web application.  **Note** - not yet implemented.  
+general commands
+--------
+  * install  
+    * installs es-doc software (client & server)  
+    * sets up required python virtual environments
+    * downloads es-doc source code form git-hub
+    * initializes es-doc databases
 
-### run-db-setup
-Runs database setup resulting in the creation and initialisation of 2 databases: **esdoc** & **esdoc_test**.  Requires PostGres authentication settings are defined as detailed in the pre-requisites above.
-
-### run-db-backup
-Backs up esdoc databases.  **Note** - default backup location is _esdoc/db/backups_.
-
-### run-db-restore
-Restores esdoc databases.  **Note** - not yet implemented.
-
-### run-db-uninstall
-Uninstalls (i.e. deletes) esdoc databases.  Performs a backup prior to deletion.
-
-### run-db-server-install
-Installs postgres 9.3 upon the target CENTOS server.  **Note** - do not run unless absolutely sure.
-
-### run-tests
-Executes the set of esdoc automated tests.  This command supports the following arguments so as to run specific tests:
-* **all** - executes all tests.  
-* **main** - executes main tests.  
-* **api-utils-ep** - executes api endpoint related tests.  
-* **api-utils-ws** - executes api web-socket tests. 
-* **api-sim-metrics** - executes api simulation metrics tests.  
-* **cv** - executes controlled vocabulary tests.  
-* **db** - executes all database tests.  
-* **db-main** - executes main database tests.  
-* **db-mq-hooks** - executes database message queue hook related tests.  
-* **db-types** - executes database table type tests.  
-* **mq** - executes all message queue tests  
-* **u-config** - executes tests over all utility functions  
-* **u-config** - executes tests over configuration utility functions  
-* **u-convert** - executes tests over conversion utility functions    
+api commands
+--------
+  * api-test  
+    * executes api automated tests  
+  * api-run  
+    * launches api web application  
+  * api-db-init  
+    * initializes database  
+  * api-db-ingest  
+    * ingests published documents from atom feeds  
+  * api-db-ingest-debug  
+    * runs ingestion debug script  
+  * api-comparator-setup  
+    * executes comparator setup  
+  * api-visualizer-setup  
+    * executes visualizer setup  
+  * api-misc  
+    * executes miscellaneous script  
+	
+meta-progamming (mp) commands
+--------
+  * mp-test  
+    * executes mp automated tests  
+  * mp-build  
+    * builds pyesdoc from meta-programming framework  
+  * mp-custom-schema  
+    * builds custom schema as proof of concept  
+	
+pyesdoc commands
+--------
+  * pyesdoc-test  
+    * executes pyesdoc automated tests  
+  * pyesdoc-publishing-scenario  
+    * illustrates pyesdoc usage scenarios    
