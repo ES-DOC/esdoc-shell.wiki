@@ -45,7 +45,7 @@ cd YOUR_WORKING_DIRECTORY
 
 ## Supported commands
 
-You can see the list of supported commands simply as follows:
+You can see the list of supported command as follows:
 ```
 cd YOUR_WORKING_DIRECTORY  
 ./esdoc/exec.sh help
