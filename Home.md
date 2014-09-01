@@ -11,28 +11,28 @@ Execute the bootstrap to prepare your system for installation.  After running th
 ```
 cd YOUR_WORKING_DIRECTORY  
 git clone https://github.com/ES-DOC/esdoc-shell.git esdoc
-./esdoc/exec.sh bootstrap
+./esdoc/exec.sh stack-bootstrap
 ```
 
 ### Step 2 - install
 Execute the installer in order to all source code and virtual environments used by the stack:  
 ```
 cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh install
+./esdoc/exec.sh stack-install
 ```
 
 ## Updating
 Once installed you can update the stack as follows:
 ```
 cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh update
+./esdoc/exec.sh stack-update
 ```
 
 ## Uninstalling
 Once installed you can uninstall the stack as follows:
 ```
 cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh uninstall
+./esdoc/exec.sh stack-uninstall
 ```
 
 ## Executing shell commands
