@@ -1,52 +1,46 @@
 ## Introduction
 The esdoc-shell is the primary interface between a system admin / developer / user and the esdoc software stack.  The shell consists of a primary script file: **exec.sh** plus other secondary script files.  It uses 2 config files: **config.json** and **exec.config** which should be edited accordingly.
 
-## Pre-requisites
-1. PostGres 9.3 server - this must be installed somewhere in your network with the default db user (postgres) and the default db template (template0).  You must configure the ~/.pgpass and/or ~./pg_hba.conf files upon all install machines so as to grant access permissions to the esdoc db server.
-
-## Installation
-Installation of the prodigies software stack is a 2 step process:
-### Step 1 - bootstrap
-Execute the bootstrap to prepare your system for installation.  After running the bootstrap there will be a single directory called esdoc.
+## Installing
+**Step 1: Download source code from GitHub**
 ```
-cd YOUR_WORKING_DIRECTORY  
+cd YOUR_WORKING_DIRECTORY
 git clone https://github.com/ES-DOC/esdoc-shell.git esdoc
-./esdoc/exec.sh stack-bootstrap
 ```
 
-### Step 2 - install
-Execute the installer in order to all source code and virtual environments used by the stack:  
+**Step 2: Run bootstrapper**
 ```
-cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh stack-install
+cd YOUR_WORKING_DIRECTORY/esdoc
+./exec.sh stack-bootstrap
 ```
+This will create the following config files in ./esdoc/ops/config:
+1. esdoc.json
+2. esdoc.sh
+If you plan to run server side processes then you will need to edit these file to reflect the setup of your environment.
+
+**Step 3: Run installer**
+```
+cd YOUR_WORKING_DIRECTORY/esdoc
+./exec.sh stack-install
+```
+This creates a local python executable plus the associated virtual environments required to run various aspects of the full stack.
+
+**Step 4: Create aliases**
+To setup ES-DOC command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
+```
+test -f YOUR_WORKING_DIRECTORY/esdoc/exec.aliases && source YOUR_WORKING_DIRECTORY/esdoc/exec.aliases
+```
+
 
 ## Updating
-Once installed you can update the stack as follows:
 ```
-cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh stack-update
+cd YOUR_WORKING_DIRECTORY/esdoc
+./exec.sh stack-update
 ```
+Please update whenever you receive notification of an ES-DOC release.
 
 ## Uninstalling
-Once installed you can uninstall the stack as follows:
 ```
-cd YOUR_WORKING_DIRECTORY  
+cd YOUR_WORKING_DIRECTORY
 ./esdoc/exec.sh stack-uninstall
-```
-
-## Executing shell commands
-Once installed you can execute a supported shell command as follows:
-```
-cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh COMMAND_NAME COMMAND_ARG
-```
-**Note** - most commands will not require an argument.
-
-## Supported commands
-
-You can see the list of supported command as follows:
-```
-cd YOUR_WORKING_DIRECTORY  
-./esdoc/exec.sh help
-```
+```T
