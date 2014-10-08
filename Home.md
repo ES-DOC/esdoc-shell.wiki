@@ -1,5 +1,5 @@
 ## Introduction
-The esdoc-shell is the primary interface between a system admin / developer / user and the esdoc software stack.  The shell consists of a primary script file: **exec.sh** plus other secondary script files.  It uses 2 config files: **config.json** and **exec.config** which should be edited accordingly.
+The esdoc-shell is the primary interface between a system admin / developer / user and the esdoc software stack.  The shell consists of a primary script file: **exec.sh** plus other secondary script files.  It uses 2 config files which are installed along with the stack.
 
 ## Installing
 **Step 1: Download source code from GitHub**
