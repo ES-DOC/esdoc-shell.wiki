@@ -20,7 +20,7 @@ This will create config files in the following sub-folder: **./esdoc/ops/config*
 cd YOUR_WORKING_DIRECTORY
 ./esdoc/exec.sh stack-install
 ```
-This creates a local python executable plus the associated virtual environments required to run various aspects of the full stack.
+This downloads the full ES-DOC stack source code and creates a local python executable plus the associated virtual environments required to run various aspects of the stack.
 
 **Step 4: Create aliases**
 To setup ES-DOC command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
