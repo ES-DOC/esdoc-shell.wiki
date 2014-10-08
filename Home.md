@@ -10,8 +10,8 @@ git clone https://github.com/ES-DOC/esdoc-shell.git esdoc
 
 **Step 2: Run bootstrapper**
 ```
-cd YOUR_WORKING_DIRECTORY/esdoc
-./exec.sh stack-bootstrap
+cd YOUR_WORKING_DIRECTORY
+./esdoc/exec.sh stack-bootstrap
 ```
 This will create the following config files in ./esdoc/ops/config:
 1. esdoc.json
@@ -20,8 +20,8 @@ If you plan to run server side processes then you will need to edit these file t
 
 **Step 3: Run installer**
 ```
-cd YOUR_WORKING_DIRECTORY/esdoc
-./exec.sh stack-install
+cd YOUR_WORKING_DIRECTORY
+./esdoc/exec.sh stack-install
 ```
 This creates a local python executable plus the associated virtual environments required to run various aspects of the full stack.
 
@@ -34,8 +34,8 @@ test -f YOUR_WORKING_DIRECTORY/esdoc/exec.aliases && source YOUR_WORKING_DIRECTO
 
 ## Updating
 ```
-cd YOUR_WORKING_DIRECTORY/esdoc
-./exec.sh stack-update
+cd YOUR_WORKING_DIRECTORY
+./esdoc/exec.sh stack-update
 ```
 Please update whenever you receive notification of an ES-DOC release.
 
@@ -43,4 +43,4 @@ Please update whenever you receive notification of an ES-DOC release.
 ```
 cd YOUR_WORKING_DIRECTORY
 ./esdoc/exec.sh stack-uninstall
-```T
+```
