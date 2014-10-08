@@ -28,6 +28,8 @@ To setup ES-DOC command line aliases add the following line to your bash profile
 test -f YOUR_WORKING_DIRECTORY/esdoc/exec.aliases && source YOUR_WORKING_DIRECTORY/esdoc/exec.aliases
 ```
 
+**Step 5: Verify**
+To verify that the install went OK simply open a new command line session and type: **esdoc-help**.  You should see help information regarding the full set of supported ES-DOC shell commands.  
 
 ## Updating
 ```
