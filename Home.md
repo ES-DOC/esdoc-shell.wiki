@@ -26,7 +26,8 @@ This downloads the full ES-DOC stack source code and creates a local python exec
 To setup ES-DOC command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
 ```
 test -f YOUR_WORKING_DIRECTORY/esdoc/exec.aliases && source YOUR_WORKING_DIRECTORY/esdoc/exec.aliases
-```
+```  
+Remember to start a new bash session if you wish to use these aliases immediately.
 
 **Step 5: Verify**  
 To verify that the install went OK simply open a new command line session and type: **esdoc-help**.  You should see help information regarding the full set of supported ES-DOC shell commands.  
