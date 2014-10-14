@@ -44,3 +44,5 @@ Please update whenever you receive notification of an ES-DOC release.
 cd YOUR_WORKING_DIRECTORY
 ./esdoc/exec.sh stack-uninstall
 ```
+## Executing commands  
+To see the list of commands upported by the shell simply open a new command lines session and type esdoc-help.  Each of the supported commands along with their expected parameters are listed.
