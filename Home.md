@@ -1,36 +1,25 @@
 ## Introduction
-The esdoc-shell is the command line interface between a system admin / developer / user and the ES-DOC software stack.  The shell consists of a primary script file: **exec.sh** and uses 2 config files which are installed along with the stack.
+The esdoc-shell is the command line interface between a system admin / developer / user and the ES-DOC software stack.  The shell supports 20+ commands and uses a few config files which are installed along with the stack.
 
 ## Installing
 **Step 1: Download source code from GitHub**
 ```
-cd YOUR_WORKING_DIRECTORY
-git clone https://github.com/ES-DOC/esdoc-shell.git esdoc
+git clone https://github.com/ES-DOC/esdoc-shell.git YOUR_WORKING_DIRECTORY/esdoc
 ```
 
-**Step 2: Run bootstrapper**
+**Step 2: Run installer**
 ```
-cd YOUR_WORKING_DIRECTORY
-./esdoc/exec.sh stack-bootstrap
+source YOUR_WORKING_DIRECTORY/esdoc/activate
+esdoc-stack-install
 ```
-This will create config files in the following sub-folder: **./esdoc/ops/config**.  Edit these file to reflect the setup of your environment.
+This downloads the full ES-DOC stack source code, creates a local python executable, creates a local virtual environment, creates local configuration files.  It takes approx. 10 minutes to execute.
 
-**Step 3: Run installer**
+**Step 3: Activation**
+Add the following line to your bash profile file ($HOME/.bash_profile):
 ```
-cd YOUR_WORKING_DIRECTORY
-./esdoc/exec.sh stack-install
-```
-This downloads the full ES-DOC stack source code and creates a local python executable plus the associated virtual environments required to run various aspects of the stack.
-
-**Step 4: Create aliases**
-To setup ES-DOC command line aliases add the following line to your bash profile file ($HOME/.bash_profile):
-```
-test -f YOUR_WORKING_DIRECTORY/esdoc/exec.aliases && source YOUR_WORKING_DIRECTORY/esdoc/exec.aliases
+source YOUR_WORKING_DIRECTORY/esdoc/activate
 ```  
-Remember to start a new bash session if you wish to use these aliases immediately.
-
-**Step 5: Verify**  
-To verify that the install went OK simply open a new command line session and type: **esdoc-help**.  You should see help information regarding the full set of supported ES-DOC shell commands.  
+Remember to start a new bash session.
 
 ## Updating
 ```
