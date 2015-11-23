@@ -11,4 +11,8 @@ Usage information is found here: [here](https://github.com/ES-DOC/esdoc-shell/bl
 
 ## Deployment
 
-Deployment information is found here: [here](https://github.com/ES-DOC/esdoc-shell/blob/master/docs/deployment.rst)
+[How to rollout a deployment](https://github.com/ES-DOC/esdoc-docs/blob/master/deployments/how-to-rollout.md).
+
+[How to rollout a deployment](https://github.com/ES-DOC/esdoc-docs/blob/master/deployments/how-to-rollout.md).
+
+
