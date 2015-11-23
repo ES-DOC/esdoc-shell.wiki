@@ -15,7 +15,7 @@ esdoc-stack-install
 This downloads the full ES-DOC stack source code, creates a local python executable, creates a local virtual environment, creates local configuration files.  It takes approx. 10 minutes to execute.
 
 **Step 3: Activation**
-Add the following line to your bash profile file ($HOME/.bash_profile):
+Add the following line to your bash profile file ($HOME/.bash_profile):  
 ```
 source YOUR_WORKING_DIRECTORY/esdoc/activate
 ```  
