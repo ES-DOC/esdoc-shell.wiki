@@ -5,6 +5,10 @@ The esdoc-shell is the command line interface between a system admin / developer
 
 Installation information is found here: [here](https://github.com/ES-DOC/esdoc-shell/blob/master/docs/installation.rst)
 
+## Configuration
+
+Configuration information is found here: [here](https://github.com/ES-DOC/esdoc-shell/blob/master/docs/configuration.rst)
+
 ## Usage
 
 Usage information is found here: [here](https://github.com/ES-DOC/esdoc-shell/blob/master/docs/usage.rst)
