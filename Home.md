@@ -9,3 +9,6 @@ Installation information is found here: [here](https://github.com/ES-DOC/esdoc-s
 
 Usage information is found here: [here](https://github.com/ES-DOC/esdoc-shell/blob/master/docs/usage.rst)
 
+## Deployment
+
+Deployment information is found here: [here](https://github.com/ES-DOC/esdoc-shell/blob/master/docs/deployment.rst)
